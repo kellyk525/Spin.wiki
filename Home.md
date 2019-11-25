@@ -22,6 +22,7 @@ Welcome to the Spin wiki!
 # Wireframes
 ![](/Users/kellyku/Desktop/Kelly.png)
 ![](/Users/kellyku/Desktop/Kelly.png?raw=true)
+![](https://ibb.co/SXTLJw7)
 /Users/kellyku/Desktop/Screen Shot 2019-11-25 at 11.05.37 AM.png
 # Implementation Timeline
 * Day 1: Setup all the Node module, getting Webpack up and have necessary libraries installed. Write an entry file with basic structure of the game. Learn basics of canvas and the libraries that I will use.
